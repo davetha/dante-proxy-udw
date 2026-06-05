@@ -1,0 +1,14 @@
+# Sensitive: live capture of the gateway's config (open-proxy ACLs, internal IP).
+# Never publish — keep local only.
+dante-backup-*/
+dante-backup/
+
+# Retired original provisioning script, superseded by recover-dante.command.
+proxy.sh
+
+# OMC orchestration state / session logs (local tooling — never publish).
+.omc/
+
+# SSH control sockets created by the recovery tool, and OS cruft.
+*.sock
+.DS_Store
